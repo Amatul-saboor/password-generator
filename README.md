@@ -1,3 +1,7 @@
+It is a password generator react application which user can customize by changing length, along with numbers and characters.
+Deployed at https://Amatul-saboor.github.io/password-generator/
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
